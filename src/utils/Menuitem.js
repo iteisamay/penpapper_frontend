@@ -1,0 +1,1 @@
+export const workspace_add_new_priamry_submenu=["Text Story","Templates","Breaking News","Push Notification","Colletion","User"];
